@@ -1,0 +1,23 @@
+Subject: New Hire Desk Setup - {employee_name} ({department})
+
+Hi Facilities Team,
+
+We have a new team member starting on {start_date}. Please prepare:
+
+Employee: {employee_name}
+Department: {department}
+Manager: {manager}
+Start Date: {start_date}
+
+Setup Needed:
+- Desk/workstation in {department} area (near {manager}'s team)
+- Office chair
+- Desk supplies (notepad, pens, etc.)
+- Badge/key card access
+- Parking pass (if applicable)
+
+Please confirm when the workspace is ready.
+
+Thanks!
+Rachel Kim
+HR Manager

@@ -1,0 +1,29 @@
+Subject: New Hire IT Setup Request - {employee_name}
+
+Hi IT Team,
+
+We have a new hire starting soon. Please set up the following:
+
+New Hire: {employee_name}
+Position: {position}
+Department: {department}
+Manager: {manager}
+Start Date: {start_date}
+
+Equipment Needed:
+- Laptop ({laptop_type})
+- Monitor
+- Keyboard/mouse
+- Phone extension
+
+Access Needed:
+- Email ({email_address})
+- Shared drives ({department} department)
+- Airtable (if Sales/Ops)
+- Standard software suite
+
+Please confirm when setup is complete.
+
+Thanks!
+Rachel Kim
+HR Manager

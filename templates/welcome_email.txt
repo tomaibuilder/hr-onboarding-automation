@@ -1,0 +1,36 @@
+Subject: Welcome to Precision Manufacturing, {employee_name}!
+
+Hi {employee_name},
+
+We're thrilled to have you joining Precision Manufacturing as {position} in the {department} team!
+
+Here are some details for your first day on {start_date}:
+
+Arrival:
+- Time: 9:00 AM
+- Location: Main entrance, 123 Manufacturing Way
+- Ask for Rachel Kim at reception
+
+Your First Day Schedule:
+- 9:00 AM - Welcome and office tour
+- 9:30 AM - HR paperwork and benefits overview
+- 10:30 AM - IT setup (laptop, accounts, access)
+- 11:30 AM - Meet your manager, {manager}
+- 12:00 PM - Team lunch
+- 1:00 PM - Department orientation
+- 3:00 PM - 1-on-1 with {manager}
+- 4:00 PM - Wrap-up and questions
+
+What to Bring:
+- Government-issued photo ID (for I-9 verification)
+- Voided check or bank details (for direct deposit)
+- Any questions you have!
+
+Your manager {manager} is looking forward to working with you.
+
+See you on {start_date}!
+
+Best,
+Rachel Kim
+HR Manager
+Precision Manufacturing, Inc.

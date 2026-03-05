@@ -1,0 +1,23 @@
+{date}
+
+Dear {employee_name},
+
+We are pleased to offer you the position of {position} at Precision Manufacturing, Inc.
+
+Position Details:
+- Job Title: {position}
+- Department: {department}
+- Manager: {manager}
+- Start Date: {start_date}
+- Salary: {salary} per year, paid bi-weekly
+- Benefits: Eligible after 90 days (details attached)
+
+Please sign and return this letter by {deadline_date}.
+
+We're excited to have you join the team!
+
+Best regards,
+
+Rachel Kim
+HR Manager
+Precision Manufacturing, Inc.

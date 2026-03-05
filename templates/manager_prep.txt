@@ -1,0 +1,27 @@
+Subject: New Hire Prep Checklist - {employee_name} starts {start_date}
+
+Hi {manager},
+
+Your new hire {employee_name} is joining the {department} team on {start_date} as {position}.
+
+Here's your onboarding prep checklist:
+
+Before Their First Day:
+[ ] Review their background and resume
+[ ] Prepare a 30-60-90 day plan outline
+[ ] Schedule a 1-on-1 for their first day (30 min)
+[ ] Identify a buddy/mentor on the team
+[ ] Clear their desk area and check equipment arrived
+[ ] Plan team introduction (lunch or standup)
+
+First Week:
+[ ] Walk them through team goals and current projects
+[ ] Introduce them to key stakeholders they'll work with
+[ ] Share relevant documentation and resources
+[ ] Set up recurring 1-on-1s (weekly recommended for first 90 days)
+
+Let me know if you have any questions about the onboarding process.
+
+Thanks!
+Rachel Kim
+HR Manager
